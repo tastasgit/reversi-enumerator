@@ -1,0 +1,13 @@
+% 初期盤面＋外周28マスに白黒同数で対称的に配置
+% 盤面:
+%   A B C D E F G H
+% 1 O X O X O X O X
+% 2 O . . . . . . O
+% 3 X . . . . . . X
+% 4 O . . O X . . O
+% 5 X . . X O . . X
+% 6 O . . . . . . O
+% 7 X . . . . . . X
+% 8 O X O X O X O X
+% 黒石: 16個, 白石: 16個, 空きマス: 32個, 黒番
+OXOXOXOXO------OX------XO--OX--OX--XO--XO------OX------XOXOXOXOX X;

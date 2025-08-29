@@ -1,0 +1,13 @@
+% 外周以外すべて埋まった盤面（内側36マスが埋まり、外周28マスが空き）
+% 盤面:
+%   A B C D E F G H
+% 1 . . . . . . . .
+% 2 . O X O X O X .
+% 3 . X O X O X O .
+% 4 . O X O X O X .
+% 5 . X O X O X O .
+% 6 . O X O X O X .
+% 7 . X O X O X O .
+% 8 . . . . . . . .
+% 黒石: 18個, 白石: 18個, 空きマス: 28個, 黒番
+---------OXOXOX--XOXOXO--OXOXOX--XOXOXO--OXOXOX--XOXOXO--------- X;
